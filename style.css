@@ -1,0 +1,33 @@
+.flex-container{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+}
+
+.first{
+    background-color: red;
+    width: 800px;
+    flex-basis: 100px;
+}
+
+.second{
+    background-color: darkblue;
+    width: 800px;
+    flex-basis: 200px;
+}
+
+.third{
+    background-color: red;
+    width: 800px;
+    flex-basis: 100px;
+}
+
+.circle{
+    background-color: white;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    top: 18%;
+    left: 20%;
+    position: fixed;
+}
